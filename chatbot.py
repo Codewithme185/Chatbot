@@ -5,7 +5,7 @@ from google import genai
 client = genai.Client(api_key="GEMINI_API_KEY")
 
 # Set up the Streamlit app
-st.title("💬 Gemini Chatbot")
+st.title("💬 Chatbot")
 st.write("Ask me anything!")
 
 # Initialize session state for chat history
