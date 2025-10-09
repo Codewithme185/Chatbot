@@ -2,7 +2,7 @@ import streamlit as st
 from google import genai
 
 # Initialize the Gemini client
-client = genai.Client(api_key="AIzaSyDuTOJ75sLAAJPlMGOOBxjIzWJvqZ_uEx8")
+client = genai.Client(api_key="GEMINI_API_KEY")
 
 # Set up the Streamlit app
 st.title("💬 Gemini Chatbot")
